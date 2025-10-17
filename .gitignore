@@ -1,6 +1,12 @@
 # Compiled class file
 *.class
 
+# Build output directories
+bin/
+out/
+build/
+target/
+
 # Log file
 *.log
 
@@ -22,3 +28,16 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# IntelliJ IDEA specific files
+.idea/
+*.iml
+*.iws
+
+# Eclipse specific files
+.classpath
+.project
+.settings/
+
+# NetBeans specific files
+nbproject/
